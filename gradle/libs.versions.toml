@@ -7,15 +7,15 @@ maven-publish = "0.37.0"
 kotlinx-browser = "0.5.0"
 
 # Camera backends used by the example pipeline.
-libyuv = "1.2.0"
-x264 = "0.165.0.1"
-x265 = "4.2.0.1"
-openh264 = "2.7.0.1"
-libde265 = "1.1.3.1"
+libyuv = "1.2.1-rolling.keaq6eLd2"
+x264 = "1.0.1-fixed.0.165.0"
+x265 = "1.0.1-fixed.4.2.0"
+openh264 = "1.0.1-fixed.2.7.0"
+libde265 = "1.0.1-fixed.1.1.3"
 
 # SDL3 window, renderer and Android activity host for the examples.
-sdl-kmp = "3.4.18.1"
-imgui-kmp = "1.93.0.1"
+sdl-kmp = "1.0.14-fixed.3.4.18"
+imgui-kmp = "1.0.18-fixed.1.93.1"
 coroutines = "1.11.0"
 
 [libraries]

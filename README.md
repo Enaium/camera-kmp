@@ -328,7 +328,7 @@ operating system and camera hardware.
 - The Android example packages the NDK 27 `libc++_shared.so`. Kotlin/Native's
   bundled libc++ lacks a `std::__ndk1` vtable used by the codec libraries, and
   replacing it with the NDK copy is what lets `libmain.so` load.
-- On Linux ARM64, the published x265-kmp `4.2.0.1` JVM JNI jar contains an
+- On Linux ARM64, the published x265-kmp `1.0.1-fixed.4.2.0` JVM JNI jar contains an
   x86_64 `libx265_jni.so` under `linux-aarch64`; JVM HEVC needs a corrected
   JNI library there. The Kotlin/Native and web HEVC paths are unaffected.
 - Kotlin/Native 2.4 does not support Linux ARM64 as a compiler host. The
